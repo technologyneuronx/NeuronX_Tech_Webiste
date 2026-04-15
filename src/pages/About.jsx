@@ -163,13 +163,14 @@ export default function About() {
         badge="About us"
         titleBefore="About "
         titleGradient="NeuronX"
-        subheading="Building Intelligent Digital Solutions"
+        subheading="Building Intelligent Digital Solutions for Modern Businesses"
+        description="We are a technology-driven team delivering web, mobile, AI, and digital solutions that help businesses grow faster."
         primaryAction={{
-          href: '#about-intro',
-          label: 'Learn more',
-          icon: 'arrow_downward',
+          to: '/services',
+          label: 'Our Services',
+          icon: 'arrow_forward',
         }}
-        secondaryAction={{ to: '/contact', label: 'Contact', icon: 'east' }}
+        secondaryAction={{ to: '/contact', label: 'Contact Us', icon: 'east' }}
       />
 
       <section

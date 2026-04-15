@@ -232,13 +232,14 @@ export default function Services() {
         badge="NeuronX Technology"
         titleBefore="Our "
         titleGradient="Services"
-        subheading="Delivering Modern Digital Solutions"
+        subheading="Delivering Intelligent Digital Solutions"
+        description="We provide end-to-end digital solutions including Web Development, App Development, UI/UX, Digital Marketing, and AI/ML."
         primaryAction={{
           href: '#service-cards',
-          label: 'Explore offerings',
+          label: 'View Services',
           icon: 'arrow_downward',
         }}
-        secondaryAction={{ to: '/contact', label: 'Get Quote', icon: 'east' }}
+        secondaryAction={{ to: '/contact', label: 'Start Project', icon: 'east' }}
       />
 
       <section

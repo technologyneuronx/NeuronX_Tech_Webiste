@@ -238,10 +238,11 @@ export default function Work() {
         badge="Portfolio"
         titleBefore="Our "
         titleGradient="Work"
-        subheading="Projects That Drive Results"
+        subheading="Crafting High-Quality Digital Solutions for Modern Businesses"
+        description="Explore our portfolio of web, mobile, UI/UX, AI, and digital marketing projects built for startups and enterprises."
         primaryAction={{
           href: '#work-filters',
-          label: 'Browse projects',
+          label: 'View Projects',
           icon: 'arrow_downward',
         }}
         secondaryAction={{ to: '/contact', label: 'Start Project', icon: 'east' }}

@@ -117,16 +117,17 @@ export default function Contact() {
         badge="Get in touch"
         titleBefore="Contact "
         titleGradient="Us"
-        subheading={"Let's Build Something Great Together"}
+        subheading="Let's Build Something Amazing Together"
+        description="Have a project in mind? Reach out to us and let's create powerful digital solutions."
         primaryAction={{
           href: '#contact-form',
-          label: 'Send a message',
-          icon: 'edit_note',
+          label: 'Get In Touch',
+          icon: 'mail',
         }}
         secondaryAction={{
           href: '#contact-quick',
-          label: 'Quick options',
-          icon: 'bolt',
+          label: 'Start Project',
+          icon: 'rocket_launch',
         }}
       />
 
@@ -335,7 +336,7 @@ export default function Contact() {
               </h2>
             </div>
             <a
-              href="https://maps.google.com/?q=Bengaluru+Karnataka+India"
+              href="https://www.google.com/maps?q=Bhopal,Madhya+Pradesh"
               className="text-sm font-medium text-[#1DA1F2] hover:text-[#00D4FF] transition-colors inline-flex items-center gap-1"
               target="_blank"
               rel="noreferrer"
@@ -347,7 +348,7 @@ export default function Contact() {
           <div className="reveal reveal-delay-1 contact-map-wrap rounded-2xl overflow-hidden border border-white/[0.1]">
             <iframe
               title="NeuronX office location"
-              src="https://maps.google.com/maps?q=Bengaluru,+Karnataka,+India&hl=en&z=11&output=embed"
+              src="https://www.google.com/maps?q=Bhopal,Madhya+Pradesh&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0, minHeight: '320px' }}
